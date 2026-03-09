@@ -30,7 +30,7 @@ reqwest = { version = "0.12", default-features = false, features = [
   "json",
   "multipart",
 ] }
-tokio = { version = "1.49", features = ["rt", "time"], optional = true }
+tokio = { version = "1.50", features = ["rt", "time"], optional = true }
 
 # Serialization
 serde = { version = "1.0", features = ["derive"] }
@@ -41,7 +41,7 @@ serde_urlencoded = "0.7"
 chrono = { version = "0.4", features = ["serde"] }
 
 # UUID support
-uuid = { version = "1.19", features = ["v4", "serde"] }
+uuid = { version = "1.22", features = ["v4", "serde"] }
 
 # Error handling
 anyhow = "1.0"
